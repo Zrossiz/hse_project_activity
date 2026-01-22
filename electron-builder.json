@@ -1,0 +1,21 @@
+{
+  "appId": "com.example.sqrtproduct",
+  "productName": "Sqrt Product",
+  "files": [
+    "src/**/*",
+    "locales/**/*",
+    "package.json"
+  ],
+  "directories": {
+    "buildResources": "build"
+  },
+  "win": {
+    "target": ["nsis"]
+  },
+  "mac": {
+    "target": ["dmg"]
+  },
+  "linux": {
+    "target": ["AppImage"]
+  }
+}

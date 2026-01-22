@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sqrt Product</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="row">
+      <h1 id="title">Sqrt Product</h1>
+
+      <div class="row gap">
+        <label>
+          <span id="lblLanguage">Language</span>
+          <select id="languageSelect"></select>
+        </label>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row gap wrap">
+        <label class="field">
+          <span id="lblInput">Input x</span>
+          <input id="inputX" placeholder="e.g. 2, -9, 1e50" />
+        </label>
+
+        <label class="field">
+          <span id="lblMode">Mode</span>
+          <select id="mode">
+            <option value="real" id="optReal">Real</option>
+            <option value="complex" id="optComplex">Complex</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span id="lblPrecision">Precision (digits)</span>
+          <input id="precision" type="number" min="5" max="200" value="50"/>
+        </label>
+
+        <button id="btnCalc">Calculate</button>
+      </div>
+
+      <div class="result">
+        <div class="muted" id="lblResult">Result</div>
+        <pre id="output">—</pre>
+        <div class="error" id="error"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

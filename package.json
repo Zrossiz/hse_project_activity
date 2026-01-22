@@ -1,0 +1,17 @@
+{
+  "name": "sqrt-product",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "mathjs": "^13.0.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "lang": "en",
+  "title": "Sqrt Product",
+  "lblLanguage": "Language",
+  "btnImportLang": "Import language JSON",
+  "lblInput": "Input x",
+  "lblMode": "Mode",
+  "optReal": "Real",
+  "optComplex": "Complex",
+  "lblPrecision": "Precision (digits)",
+  "btnCalc": "Calculate",
+  "lblResult": "Result",
+  "footerNote": "Tip: add new locale by dropping xx.json into locales/ and pick it in the list — no restart needed.",
+  "errEmpty": "Please enter a number.",
+  "errNegativeReal": "Real mode cannot compute sqrt(x) for x < 0. Switch to Complex mode.",
+  "errParse": "Cannot parse or compute. Check input format and precision."
+}
