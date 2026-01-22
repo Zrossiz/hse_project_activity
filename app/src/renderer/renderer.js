@@ -37,7 +37,6 @@ async function calculate() {
 
 document.addEventListener("DOMContentLoaded", async () => {
   const languageSelect = document.getElementById("languageSelect");
-  const btnImport = document.getElementById("btnImportLang");
   const btnCalc = document.getElementById("btnCalc");
 
   const langs = await window.api.listLocales();
@@ -61,23 +60,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   languageSelect.addEventListener("change", async () => {
     await applyLanguage(languageSelect.value);
-  });
-
-  btnImport.addEventListener("click", async () => {
-    const res = await window.api.importLocaleJson();
-    if (!res.ok) return;
-
-    const newLang = res.lang;
-
-    if (![...languageSelect.options].some(o => o.value === newLang)) {
-      const opt = document.createElement("option");
-      opt.value = newLang;
-      opt.textContent = newLang.toUpperCase();
-      languageSelect.appendChild(opt);
-    }
-
-    languageSelect.value = newLang;
-    await applyLanguage(newLang);
   });
 
   btnCalc.addEventListener("click", calculate);
