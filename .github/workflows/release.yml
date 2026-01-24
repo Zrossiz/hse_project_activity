@@ -68,5 +68,15 @@ jobs:
         with:
           files: artifacts/*
           generate_release_notes: true
+          append_body: true
+          body: |
+            ## Contributors
+            
+            - [@Zrossiz](https://github.com/Zrossiz)
+            - [@dzolotykh](https://github.com/dzolotykh)
+            - [@levYatsishin](https://github.com/levYatsishin)
+            
+            ### Special Thanks
+            - 邵景澄 (Shào Jǐngchéng) — Chinese localization
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
