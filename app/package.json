@@ -1,6 +1,8 @@
 {
   "name": "sqrt-product",
   "version": "1.0.0",
+  "description": "Square root calculator with arbitrary precision",
+  "author": "HSE Project",
   "main": "src/main.js",
   "scripts": {
     "dev": "electron .",
@@ -9,10 +11,10 @@
     "test": "jest"
   },
   "dependencies": {
-    "electron": "^31.0.0",
     "mathjs": "^13.0.0"
   },
   "devDependencies": {
+    "electron": "^31.0.0",
     "electron-builder": "^24.0.0",
     "jest": "^30.2.0"
   }
