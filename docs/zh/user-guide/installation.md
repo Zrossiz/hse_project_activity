@@ -43,3 +43,26 @@ npm run dist
 - Windows: 通常只需安装 Node.js LTS。
 - macOS: 首次启动可能需要在安全设置中允许。
 - Linux: AppImage 需要可执行权限。
+
+## 自动发布（维护者指南）
+
+项目使用 GitHub Actions 自动构建和发布版本。
+
+创建新版本的步骤：
+
+1. 确保所有更改已合并到 `main` 分支。
+2. 创建并推送版本标签：
+
+```bash
+git checkout main
+git pull
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+3. GitHub Actions 将自动：
+   - 构建 macOS 的 `.dmg` 文件
+   - 构建 Windows 的 `.exe` 文件
+   - 创建包含这些文件的 GitHub Release
+
+发布文件将在[发布页面](https://github.com/Zrossiz/hse_project_activity/releases)提供。

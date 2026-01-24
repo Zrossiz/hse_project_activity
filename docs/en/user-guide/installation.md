@@ -43,3 +43,26 @@ Build outputs are placed in `app/dist`.
 - Windows: Node.js LTS is usually enough for this project.
 - macOS: you may need to allow the app in Security & Privacy on first run.
 - Linux: AppImage requires executable permissions.
+
+## Automated releases (for maintainers)
+
+The project uses GitHub Actions to automatically build and publish releases.
+
+To create a new release:
+
+1. Make sure all changes are merged to `main`.
+2. Create and push a version tag:
+
+```bash
+git checkout main
+git pull
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+3. GitHub Actions will automatically:
+   - Build `.dmg` for macOS
+   - Build `.exe` for Windows
+   - Create a GitHub Release with these files attached
+
+Release artifacts will be available on the [Releases page](https://github.com/Zrossiz/hse_project_activity/releases).
