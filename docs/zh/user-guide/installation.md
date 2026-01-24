@@ -40,9 +40,28 @@ npm run dist
 
 ## 操作系统说明
 
-- Windows: 通常只需安装 Node.js LTS。
-- macOS: 首次启动可能需要在安全设置中允许。
-- Linux: AppImage 需要可执行权限。
+### Windows
+通常只需安装 Node.js LTS。
+
+### macOS
+应用未使用 Apple Developer 证书签名，因此 macOS Gatekeeper 可能会阻止运行，提示*「Sqrt Product 已损坏，无法打开」*。
+
+**方法一 — 终端（推荐）：**
+```bash
+xattr -cr /Applications/Sqrt\ Product.app
+```
+
+**方法二 — 系统设置：**
+1. 尝试打开应用
+2. 前往 **系统设置 → 隐私与安全性**
+3. 找到关于「Sqrt Product」被阻止的提示，点击 **仍要打开**
+
+### Linux
+AppImage 需要可执行权限：
+```bash
+chmod +x Sqrt.Product-*.AppImage
+./Sqrt.Product-*.AppImage
+```
 
 ## 自动发布（维护者指南）
 
