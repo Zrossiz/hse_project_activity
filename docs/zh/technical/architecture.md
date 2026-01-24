@@ -224,7 +224,7 @@ flowchart TD
     MODE -->|real| ERROR[返回错误:<br/>negative_real]
     MODE -->|complex| COMPLEX[转换为复数:<br/>x + 0i]
     
-    COMPLEX --> COMPLEX_CALC[计算 √(x+0i)]
+    COMPLEX --> COMPLEX_CALC["计算 √(x+0i)"]
     COMPLEX_CALC --> FORMAT_C[格式化: ai]
     
     REAL_CALC --> FORMAT_R[格式化结果]
