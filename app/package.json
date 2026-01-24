@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "Square root calculator with arbitrary precision",
   "author": "HSE Project",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zrossiz/hse_project_activity.git"
+  },
   "main": "src/main.js",
   "scripts": {
     "dev": "electron .",

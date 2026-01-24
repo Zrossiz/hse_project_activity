@@ -1,6 +1,7 @@
 {
   "appId": "com.example.sqrtproduct",
   "productName": "Sqrt Product",
+  "publish": null,
   "files": [
     "src/**/*",
     "locales/**/*",
