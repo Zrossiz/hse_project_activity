@@ -6,9 +6,12 @@ function setOutput(text) {
   document.getElementById("output").textContent = text;
 }
 
-async function applyLanguage(lang) {
+async function applyLanguage(lang, save = true) {
   await I18N.load(lang);
   I18N.applyToDom();
+  if (save) {
+    I18N.savePreference(lang);
+  }
 }
 
 async function calculate() {
@@ -54,9 +57,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     languageSelect.appendChild(opt);
   }
 
-  const defaultLang = langs.includes("en") ? "en" : langs[0];
+  // Приоритет: сохранённый язык > английский > первый доступный
+  const savedLang = I18N.loadPreference();
+  const defaultLang = (savedLang && langs.includes(savedLang)) 
+    ? savedLang 
+    : (langs.includes("en") ? "en" : langs[0]);
+  
   languageSelect.value = defaultLang;
-  await applyLanguage(defaultLang);
+  await applyLanguage(defaultLang, false); // не сохраняем повторно при инициализации
 
   languageSelect.addEventListener("change", async () => {
     await applyLanguage(languageSelect.value);

@@ -1,0 +1,18 @@
+{
+  "lang": "zh",
+  "title": "平方根计算器",
+  "lblLanguage": "语言",
+  "btnImportLang": "导入语言 JSON",
+  "lblInput": "输入 x",
+  "placeholderX": "例如 2, -9, 1e50",
+  "lblMode": "模式",
+  "optReal": "实数",
+  "optComplex": "复数",
+  "lblPrecision": "精度（位数）",
+  "btnCalc": "计算",
+  "lblResult": "结果",
+  "footerNote": "提示：将 xx.json 文件放入 locales/ 文件夹并在列表中选择——无需重启。",
+  "errEmpty": "请输入一个数字。",
+  "errNegativeReal": "实数模式无法计算 x < 0 的平方根。请切换到复数模式。",
+  "errParse": "无法解析或计算。请检查输入格式和精度。"
+}

@@ -4,6 +4,7 @@
   "lblLanguage": "Language",
   "btnImportLang": "Import language JSON",
   "lblInput": "Input x",
+  "placeholderX": "e.g. 2, -9, 1e50",
   "lblMode": "Mode",
   "optReal": "Real",
   "optComplex": "Complex",

@@ -4,6 +4,7 @@
   "lblLanguage": "Язык",
   "btnImportLang": "Импорт JSON языка",
   "lblInput": "Введите x",
+  "placeholderX": "напр. 2, -9, 1e50",
   "lblMode": "Режим",
   "optReal": "Вещественный",
   "optComplex": "Комплексный",
