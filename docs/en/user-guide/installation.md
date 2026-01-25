@@ -46,12 +46,12 @@ Node.js LTS is usually enough for this project.
 ### macOS
 The app is not signed with an Apple Developer certificate, so macOS Gatekeeper may block it with a message like *"Sqrt Product is damaged and can't be opened"*.
 
-**Solution 1 — Terminal (recommended):**
+**Solution 1 -- Terminal (recommended):**
 ```bash
 xattr -cr /Applications/Sqrt\ Product.app
 ```
 
-**Solution 2 — System Settings:**
+**Solution 2 -- System Settings:**
 1. Try to open the app
 2. Go to **System Settings → Privacy & Security**
 3. Find the message about "Sqrt Product was blocked" and click **Open Anyway**

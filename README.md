@@ -12,6 +12,7 @@ Sqrt Product -- приложение на Electron для вычисления �
 - Высокая точность (5-200 значимых цифр)
 - Ввод с точкой или запятой
 - Локализация через JSON и импорт языков из интерфейса
+- Импорт нового языка на лету (без перезапуска), с сохранением в профиле пользователя
 - Готовые релизы для Windows, macOS и Linux
 
 ## Установка
@@ -80,6 +81,7 @@ Sqrt Product is an Electron app for high-precision square root calculations. It 
 - High precision (5-200 significant digits)
 - Input with dot or comma
 - JSON-based localization with in-app import
+- Import new languages at runtime (no restart), persisted in the user profile
 - Prebuilt releases for Windows, macOS, and Linux
 
 ## Installation

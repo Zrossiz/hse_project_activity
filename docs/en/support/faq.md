@@ -26,3 +26,11 @@ The app clamps precision to 5-200 significant digits.
 ## Where are the locale files stored?
 
 In development: `app/locales/`. You can also import JSON via the UI.
+
+## Can I add a language without restarting?
+
+Yes. Use "Import language JSON" -- the new language appears in the list and becomes available immediately.
+
+## Where should I post questions or requests?
+
+Please use GitHub Issues -- it is the main feedback channel and acts as the project forum.

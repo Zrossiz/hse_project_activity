@@ -1,6 +1,6 @@
 # Sqrt Product Documentation
 
-Sqrt Product is an Electron app for high-precision square root calculations. It supports real and complex modes and a JSON-based UI localization system. Prebuilt releases are available for Windows, macOS, and Linux.
+Sqrt Product is an Electron app for high-precision square root calculations. It supports real and complex modes and a JSON-based UI localization system. New languages can be imported at runtime without restarting the app. Prebuilt releases are available for Windows, macOS, and Linux.
 
 ## Contents
 

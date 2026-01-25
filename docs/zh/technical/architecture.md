@@ -71,8 +71,14 @@ graph TB
   - 纯函数计算 sqrt。
   - 用于测试，也可被其他模块复用。
 
+- 语言验证: `app/src/core/localeValidator.js`
+  - 导入 JSON 时检查必需键和数值类型。
+
 - 本地化: `app/locales/*.json`
   - UI 文本和错误信息的 JSON 词典。
+
+- 用户语言: `userData/locales/*.json`
+  - 导入后保存，优先于同名内置语言。
 
 - 测试: `app/tests/*`
   - 验证计算和本地化键一致性。

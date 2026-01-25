@@ -9,7 +9,8 @@
 
 - Ensure the file is valid UTF-8 JSON.
 - The file must include `lang` and all required keys.
-- In some packaged builds the app folder can be read-only. Run from source or add locales before building.
+- All values in the locale file must be strings.
+- Imported languages are saved to `userData/locales/`, so packaged builds can import without touching the app folder.
 
 ## "Please enter a number."
 

@@ -71,8 +71,14 @@ graph TB
   - Pure sqrt calculation function.
   - Used in tests and reusable in other modules.
 
+- Locale validation: `app/src/core/localeValidator.js`
+  - Checks required keys and value types when importing JSON.
+
 - Locales: `app/locales/*.json`
   - JSON dictionaries for UI and error messages.
+
+- User locales: `userData/locales/*.json`
+  - Saved on import and override built-in locales with the same code.
 
 - Tests: `app/tests/*`
   - Verifies calculations and locale completeness.

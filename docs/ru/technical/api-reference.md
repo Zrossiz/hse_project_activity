@@ -57,6 +57,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 ["en", "ru", ...]
 ```
 
+Возвращает объединённый список встроенных и пользовательских локалей. Если коды совпадают, приоритет у пользовательской локали.
+
 ### `read-locale`
 
 **Запрос**
@@ -73,6 +75,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 { ok: false, error: "not_found" }
 ```
 
+Читает сначала из `userData/locales/`, затем из встроенных локалей `app/locales/`.
+
 ### `import-locale-json`
 
 **Запрос**
@@ -86,6 +90,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 // или
 { ok: false, error: string, details?: string[] }
 ```
+
+При успехе локаль сохраняется в `userData/locales/` и сразу доступна в списке языков.
 
 **Коды ошибок**
 

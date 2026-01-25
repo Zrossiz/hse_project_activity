@@ -46,12 +46,12 @@ npm run dist
 ### macOS
 应用未使用 Apple Developer 证书签名，因此 macOS Gatekeeper 可能会阻止运行，提示*「Sqrt Product 已损坏，无法打开」*。
 
-**方法一 — 终端（推荐）：**
+**方法一 -- 终端（推荐）：**
 ```bash
 xattr -cr /Applications/Sqrt\ Product.app
 ```
 
-**方法二 — 系统设置：**
+**方法二 -- 系统设置：**
 1. 尝试打开应用
 2. 前往 **系统设置 → 隐私与安全性**
 3. 找到关于「Sqrt Product」被阻止的提示，点击 **仍要打开**

@@ -1,6 +1,6 @@
 # Sqrt Product 文档
 
-Sqrt Product 是基于 Electron 的高精度平方根计算应用。支持实数和复数模式，界面通过 JSON 本地化。提供 Windows、macOS 和 Linux 的预构建版本。
+Sqrt Product 是基于 Electron 的高精度平方根计算应用。支持实数和复数模式，界面通过 JSON 本地化。新语言可在运行中导入，无需重启。提供 Windows、macOS 和 Linux 的预构建版本。
 
 ## 目录
 

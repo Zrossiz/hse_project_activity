@@ -57,6 +57,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 ["en", "ru", ...]
 ```
 
+返回内置语言与用户导入语言的合并列表。同名时以用户语言为准。
+
 ### `read-locale`
 
 **请求**
@@ -73,6 +75,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 { ok: false, error: "not_found" }
 ```
 
+优先从 `userData/locales/` 读取, 若不存在则读取 `app/locales/`。
+
 ### `import-locale-json`
 
 **请求**
@@ -86,6 +90,8 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 // 或
 { ok: false, error: string, details?: string[] }
 ```
+
+成功后语言会保存到 `userData/locales/`, 并立即可用。
 
 **错误码**
 

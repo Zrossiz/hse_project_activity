@@ -7,6 +7,7 @@ The primary workflow is to install a prebuilt release. A source-based dev run is
 1. Download the release for your OS.
 2. Install the app (Windows/macOS) or run the AppImage (Linux).
 3. Open the app, enter a number, choose a mode, and click "Calculate".
+4. You can switch and import languages at runtime without restarting the app.
 
 ## Run from source
 

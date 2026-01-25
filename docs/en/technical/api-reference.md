@@ -57,6 +57,8 @@ File: `app/src/main.js`
 ["en", "ru", ...]
 ```
 
+Includes both built-in and user-imported locales. If the same language code exists in both, the user locale takes priority.
+
 ### `read-locale`
 
 **Request**
@@ -73,6 +75,8 @@ File: `app/src/main.js`
 { ok: false, error: "not_found" }
 ```
 
+Reads from `userData/locales/` first, then falls back to built-in locales in `app/locales/`.
+
 ### `import-locale-json`
 
 **Request**
@@ -86,6 +90,8 @@ No parameters (opens a file picker dialog).
 // or
 { ok: false, error: string, details?: string[] }
 ```
+
+On success, the locale is saved to `userData/locales/` and becomes available immediately.
 
 **Error codes**
 

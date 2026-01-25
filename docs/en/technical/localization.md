@@ -35,7 +35,7 @@ Minimal structure:
 **Requirements**
 
 - All locales must share the same set of keys.
-- The language code is taken from the `lang` field in the JSON file.
+- The language code is taken from the filename. When importing via UI, the `lang` field is used if present; otherwise the filename is used.
 - Files must be valid UTF-8 JSON.
 - All values in the locale file must be strings.
 
@@ -59,7 +59,7 @@ User locales take priority over built-in locales with the same language code.
 1. Click "Import language JSON".
 2. Choose a local JSON file.
 3. The file is validated for required keys and value types.
-4. If valid, the language is saved to user data and becomes active.
+4. If valid, the language is saved to user data and becomes active immediately, without restart.
 5. The imported language persists between app restarts.
 
 ## Validation
