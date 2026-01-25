@@ -34,9 +34,13 @@ The app accepts a comma as a decimal separator:
 
 ## 5. Add a language via import
 
-1. Click "Import language JSON".
-2. Choose a localization JSON file.
-3. The new language appears in the list and becomes active.
+1. Click "Import language JSON" button next to the language selector.
+2. Choose a localization JSON file from your computer.
+3. The file is validated to ensure it has all required translation keys.
+4. If valid, the new language appears in the list and becomes active.
+5. The imported language is saved and will be available after restarting the app.
+
+**Note**: If the JSON file is missing required keys or has invalid values, an error message will be displayed explaining what needs to be fixed.
 
 ## Screenshots
 

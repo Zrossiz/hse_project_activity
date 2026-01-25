@@ -84,5 +84,42 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 ```js
 { ok: true, lang: string }
 // или
-{ ok: false, error: "canceled" | "invalid_json" }
+{ ok: false, error: string, details?: string[] }
+```
+
+**Коды ошибок**
+
+- `canceled` -- пользователь отменил выбор файла.
+- `read_error` -- не удалось прочитать выбранный файл.
+- `invalid_json` -- файл не является валидным JSON.
+- `missing_keys` -- в файле локализации отсутствуют обязательные ключи (details содержит список отсутствующих ключей).
+- `invalid_values` -- файл локализации содержит нестроковые значения (details содержит список невалидных ключей).
+
+## Валидация локалей
+
+Файл: `app/src/core/localeValidator.js`
+
+**Сигнатура**
+
+```js
+validateLocaleData(data) => { valid: boolean, error?: string, missingKeys?: string[], invalidKeys?: string[] }
+```
+
+**Правила валидации**
+
+1. Данные должны быть непустым объектом.
+2. Все обязательные ключи должны присутствовать.
+3. Все значения должны быть строками.
+
+**Обязательные ключи**
+
+```js
+const REQUIRED_LOCALE_KEYS = [
+  "lang", "title", "lblLanguage", "btnImportLang",
+  "lblInput", "lblMode", "optReal", "optComplex",
+  "lblPrecision", "btnCalc", "lblResult", "footerNote",
+  "errEmpty", "errNegativeReal", "errParse", "placeholderX",
+  "errInvalidJson", "errMissingKeys", "errInvalidValues",
+  "errReadError", "errImportFailed"
+];
 ```

@@ -14,5 +14,10 @@
   "footerNote": "Tip: add new locale by dropping xx.json into locales/ and pick it in the list — no restart needed.",
   "errEmpty": "Please enter a number.",
   "errNegativeReal": "Real mode cannot compute sqrt(x) for x < 0. Switch to Complex mode.",
-  "errParse": "Cannot parse or compute. Check input format and precision."
+  "errParse": "Cannot parse or compute. Check input format and precision.",
+  "errInvalidJson": "Invalid JSON file format.",
+  "errMissingKeys": "Missing required keys in locale file.",
+  "errInvalidValues": "All values must be strings.",
+  "errReadError": "Failed to read file.",
+  "errImportFailed": "Failed to import language file."
 }
