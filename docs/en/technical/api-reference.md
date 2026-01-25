@@ -84,5 +84,42 @@ No parameters (opens a file picker dialog).
 ```js
 { ok: true, lang: string }
 // or
-{ ok: false, error: "canceled" | "invalid_json" }
+{ ok: false, error: string, details?: string[] }
+```
+
+**Error codes**
+
+- `canceled` -- user canceled the file picker.
+- `read_error` -- failed to read the selected file.
+- `invalid_json` -- file is not valid JSON.
+- `missing_keys` -- locale file is missing required keys (details contains the list of missing keys).
+- `invalid_values` -- locale file contains non-string values (details contains the list of invalid keys).
+
+## Locale validation
+
+File: `app/src/core/localeValidator.js`
+
+**Signature**
+
+```js
+validateLocaleData(data) => { valid: boolean, error?: string, missingKeys?: string[], invalidKeys?: string[] }
+```
+
+**Validation rules**
+
+1. Data must be a non-null object.
+2. All required keys must be present.
+3. All values must be strings.
+
+**Required keys**
+
+```js
+const REQUIRED_LOCALE_KEYS = [
+  "lang", "title", "lblLanguage", "btnImportLang",
+  "lblInput", "lblMode", "optReal", "optComplex",
+  "lblPrecision", "btnCalc", "lblResult", "footerNote",
+  "errEmpty", "errNegativeReal", "errParse", "placeholderX",
+  "errInvalidJson", "errMissingKeys", "errInvalidValues",
+  "errReadError", "errImportFailed"
+];
 ```

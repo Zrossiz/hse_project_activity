@@ -77,12 +77,49 @@ calcSqrt({ xRaw, mode = "real", precision = 50 }) => { ok, result? , error? }
 
 **请求**
 
-无需参数 (打开文件选择对话框)。
+无需参数（打开文件选择对话框）。
 
 **响应**
 
 ```js
 { ok: true, lang: string }
 // 或
-{ ok: false, error: "canceled" | "invalid_json" }
+{ ok: false, error: string, details?: string[] }
+```
+
+**错误码**
+
+- `canceled` -- 用户取消了文件选择。
+- `read_error` -- 无法读取选中的文件。
+- `invalid_json` -- 文件不是有效的 JSON。
+- `missing_keys` -- 语言文件缺少必需的键（details 包含缺失键的列表）。
+- `invalid_values` -- 语言文件包含非字符串值（details 包含无效键的列表）。
+
+## 语言验证
+
+文件: `app/src/core/localeValidator.js`
+
+**签名**
+
+```js
+validateLocaleData(data) => { valid: boolean, error?: string, missingKeys?: string[], invalidKeys?: string[] }
+```
+
+**验证规则**
+
+1. 数据必须是非空对象。
+2. 所有必需的键必须存在。
+3. 所有值必须是字符串。
+
+**必需的键**
+
+```js
+const REQUIRED_LOCALE_KEYS = [
+  "lang", "title", "lblLanguage", "btnImportLang",
+  "lblInput", "lblMode", "optReal", "optComplex",
+  "lblPrecision", "btnCalc", "lblResult", "footerNote",
+  "errEmpty", "errNegativeReal", "errParse", "placeholderX",
+  "errInvalidJson", "errMissingKeys", "errInvalidValues",
+  "errReadError", "errImportFailed"
+];
 ```

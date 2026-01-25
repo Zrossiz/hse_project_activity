@@ -14,5 +14,10 @@
   "footerNote": "提示：将 xx.json 文件放入 locales/ 文件夹并在列表中选择——无需重启。",
   "errEmpty": "请输入一个数字。",
   "errNegativeReal": "实数模式无法计算 x < 0 的平方根。请切换到复数模式。",
-  "errParse": "无法解析或计算。请检查输入格式和精度。"
+  "errParse": "无法解析或计算。请检查输入格式和精度。",
+  "errInvalidJson": "无效的 JSON 文件格式。",
+  "errMissingKeys": "语言文件缺少必需的键。",
+  "errInvalidValues": "所有值必须是字符串。",
+  "errReadError": "无法读取文件。",
+  "errImportFailed": "导入语言文件失败。"
 }
