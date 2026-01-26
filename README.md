@@ -55,7 +55,7 @@ npm test
 - Русская: `docs/ru/index.md`
 - English: `docs/en/index.md`
 - 中文: `docs/zh/index.md`
-
+ - for reading: https://markoff220.github.io/sqrt_product_docs/
 ## Структура проекта
 
 ```
